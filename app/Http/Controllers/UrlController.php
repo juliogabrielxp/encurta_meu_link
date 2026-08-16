@@ -34,7 +34,7 @@ class UrlController extends Controller
        $url = Url::firstOrCreate(
             [
                 'original_url' => $request->original_url,
-                'session_id'   => session()->getId(), // deduplica só dentro da mesma sessão
+                'session_id'   => session()->getId(),
             ],
             [
                 'code' => Str::random(6),
